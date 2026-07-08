@@ -1,0 +1,24 @@
+{
+  "name": "Wonder Consulting RH",
+  "short_name": "Wonder RH",
+  "description": "Cabinet de conseil spécialisé en Ressources Humaines, Recrutement et Transformation RH — RDC, Afrique & Europe",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6F2D8F",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/ico/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/ico/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
