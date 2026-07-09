@@ -89,7 +89,7 @@
                 <a href="blog.html">Blog</a>
                 <a href="contact.html">Contact</a>
             </nav>
-            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" onclick="this.classList.toggle('active'); document.getElementById('mobileNav').classList.toggle('active');">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
                 <span></span><span></span><span></span>
             </button>
             <a href="contact.html" class="btn btn-primary">Prendre rendez-vous</a>
@@ -106,7 +106,7 @@
     </header>
 
     <!-- Page Header Hero -->
-    <section class="bg-gradient-purple" style="background: linear-gradient(135deg, rgba(138, 73, 151, 0.4), rgba(64, 30, 71, 0.4)), url('hero/propos.png') center/cover no-repeat; padding-top: 140px; padding-bottom: 5rem;">
+    <section id="apropos-hero" class="bg-gradient-purple" style="background: linear-gradient(135deg, rgba(138, 73, 151, 0.4), rgba(64, 30, 71, 0.4)), url('hero/propos.png') center/cover no-repeat; padding-top: 140px; padding-bottom: 5rem;">
         <div class="container reveal">
             <h1 class="section-title mb-0" style="color: white;">À propos de nous</h1>
             <p class="section-desc mt-md" style="color: rgba(255, 255, 255, 0.9); max-width: 800px;">
@@ -114,6 +114,22 @@
             </p>
         </div>
     </section>
+
+    <!-- Sous-menu de navigation (Anchor Navigation) -->
+    <nav class="anchor-nav" id="anchorNav" aria-label="Navigation des sections">
+        <div class="container anchor-nav-container">
+            <ul class="anchor-nav-list">
+                <li><a href="#apropos-hero" class="anchor-nav-link active">Accueil</a></li>
+                <li><a href="#apropos" class="anchor-nav-link">Présentation</a></li>
+                <li><a href="#valeurs" class="anchor-nav-link">Valeurs</a></li>
+                <li><a href="#difference" class="anchor-nav-link">Différence</a></li>
+                <li><a href="#engagement" class="anchor-nav-link">Engagement</a></li>
+                <li><a href="#confiance" class="anchor-nav-link">Confiance</a></li>
+                <li><a href="#clients" class="anchor-nav-link">Clients</a></li>
+                <li><a href="#methodologie" class="anchor-nav-link">Méthodologie</a></li>
+            </ul>
+        </div>
+    </nav>
 
     <!-- À propos & Vision -->
     <section id="apropos">
@@ -151,7 +167,7 @@
     </section>
 
     <!-- Nos Valeurs Premium -->
-    <section class="bg-gray-light">
+    <section id="valeurs" class="bg-gray-light">
         <div class="container">
             <div class="section-header reveal">
                 <span class="section-subtitle">Fondements de notre Excellence</span>
@@ -195,7 +211,7 @@
     </section>
 
     <!-- Pourquoi choisir notre cabinet ? -->
-    <section>
+    <section id="difference">
         <div class="container">
             <div class="section-header reveal">
                 <span class="section-subtitle">Notre Différence</span>
@@ -229,30 +245,30 @@
     </section>
 
     <!-- Notre Engagement -->
-    <section class="bg-gradient-purple" style="color: white;">
+    <section id="engagement" style="background: linear-gradient(135deg, var(--primary-purple), var(--primary-purple-dark)); color: white; padding: 5rem 0; border-top: 1px solid rgba(255,255,255,0.15);">
         <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle" style="color: var(--accent-gold); background: rgba(255, 255, 255, 0.1);">Notre Promesse</span>
-                <h2 class="section-title" style="color: white;">Notre Engagement</h2>
-                <p class="section-desc" style="color: rgba(255, 255, 255, 0.9);">
+            <div class="section-header reveal" style="text-align: center;">
+                <span class="section-subtitle" style="color: var(--accent-gold); background: rgba(255,255,255,0.12);">Notre Promesse</span>
+                <h2 class="section-title" style="color: white !important;">Notre Engagement</h2>
+                <p class="section-desc" style="color: rgba(255,255,255,0.9);">
                     Nous mettons notre expertise au service des organisations qui souhaitent faire de leur capital humain un véritable facteur de performance et de compétitivité.
                 </p>
             </div>
-            
-            <div class="card reveal delay-100" style="background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); text-align: center;">
+
+            <div class="card reveal delay-100" style="background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); text-align: center; margin-top: 2rem; box-shadow: none;">
                 <h3 style="color: white;">Notre engagement est simple</h3>
-                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.25rem; line-height: 1.6;">
+                <p style="color: rgba(255,255,255,0.95); font-size: 1.25rem; line-height: 1.6;">
                     Vous accompagner avec professionnalisme, proximité et exigence afin de construire des solutions RH durables, créatrices de valeur et adaptées à vos ambitions.
                 </p>
-                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem; font-style: italic; margin-top: 2rem;">
-                    « Ensemble, donnons une nouvelle dimension à votre capital humain »
+                <p style="color: white; font-size: 1.125rem; font-style: italic; margin-top: 2rem; font-weight: 600;">
+                    « Ensemble, donnons une nouvelle dimension à votre capital humain »
                 </p>
             </div>
         </div>
     </section>
 
     <!-- Pourquoi nous faire confiance ? -->
-    <section>
+    <section id="confiance">
         <div class="container">
             <div class="section-header reveal">
                 <span class="section-subtitle">Notre Approche</span>
@@ -277,7 +293,7 @@
     </section>
 
     <!-- CTA -->
-    <section class="cta-section">
+    <section id="consultation" class="cta-section">
         <div class="container-narrow reveal">
             <h2>Prêt à transformer vos Ressources Humaines ?</h2>
             <p>Découvrez comment notre expertise peut contribuer à la performance durable de votre organisation.</p>
@@ -288,6 +304,71 @@
             </div>
         </div>
     </section>
+
+    <!-- Qui accompagnons-nous ? -->
+    <section id="clients">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Notre Écosystème Client</span>
+                <h2 class="section-title">Qui accompagnons-nous ?</h2>
+                <p class="section-desc">Nous accompagnons les organisations de toutes tailles et de tous secteurs d'activité dans leurs projets RH et leurs transformations. Quelle que soit la maturité de votre fonction RH, nous adaptons notre accompagnement à vos enjeux, à votre environnement et à vos ambitions.</p>
+            </div>
+            
+            <div class="values-grid reveal delay-100" style="margin-top: 3rem;">
+                <div class="value-card">
+                    <div class="expertise-icon" style="justify-content: center; margin-bottom: 1rem;"><i class="ph-fill ph-buildings"></i></div>
+                    <h3 style="margin-bottom: 0;">Grandes Entreprises</h3>
+                </div>
+                <div class="value-card">
+                    <div class="expertise-icon" style="justify-content: center; margin-bottom: 1rem;"><i class="ph-fill ph-storefront"></i></div>
+                    <h3 style="margin-bottom: 0;">PME & ETI</h3>
+                </div>
+                <div class="value-card">
+                    <div class="expertise-icon" style="justify-content: center; margin-bottom: 1rem;"><i class="ph-fill ph-rocket"></i></div>
+                    <h3 style="margin-bottom: 0;">Start-up & Croissance</h3>
+                </div>
+                <div class="value-card">
+                    <div class="expertise-icon" style="justify-content: center; margin-bottom: 1rem;"><i class="ph-fill ph-bank"></i></div>
+                    <h3 style="margin-bottom: 0;">Institutions Publiques</h3>
+                </div>
+                <div class="value-card">
+                    <div class="expertise-icon" style="justify-content: center; margin-bottom: 1rem;"><i class="ph-fill ph-globe"></i></div>
+                    <h3 style="margin-bottom: 0;">Organisations Internationales</h3>
+                </div>
+                <div class="value-card">
+                    <div class="expertise-icon" style="justify-content: center; margin-bottom: 1rem;"><i class="ph-fill ph-hands-clapping"></i></div>
+                    <h3 style="margin-bottom: 0;">ONG & Associations</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notre Méthodologie (Aperçu) -->
+    <section id="methodologie" class="bg-gray-light">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Notre Approche</span>
+                <h2 class="section-title">Notre Méthodologie</h2>
+                <p class="section-desc">Notre approche repose sur une démarche structurée et collaborative, conçue pour répondre aux besoins spécifiques de chaque organisation.</p>
+            </div>
+            
+            <div class="about-grid reveal delay-100">
+                <div class="card">
+                    <h3 class="mb-md">Processus d'Accompagnement</h3>
+                    <p>Nous analysons vos enjeux, identifions les leviers d'amélioration, élaborons des solutions adaptées et vous accompagnons dans leur mise en œuvre afin de garantir des résultats durables et mesurables.</p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="mb-md">Approche Structurée</h3>
+                    <p>Notre méthodologie combine expertise technique, vision stratégique et compréhension approfondie des réalités opérationnelles.</p>
+                    <div class="text-center mt-md">
+                        <a href="methodologie.html" class="btn btn-outline">Découvrir notre méthodologie complète</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
 
     <!-- Footer Premium -->
     <footer class="footer">
@@ -351,5 +432,102 @@
     </footer>
 
     <script src="js/main.js"></script>
+    
+    <!-- Script pour l'Anchor Navigation -->
+    <script>
+    (function() {
+        // Ne s'exécute que si le sous-menu existe sur la page
+        const anchorNav = document.getElementById('anchorNav');
+        if (!anchorNav) return;
+
+        const anchorLinks = document.querySelectorAll('.anchor-nav-link');
+        const sections = document.querySelectorAll('section[id]');
+        const header = document.querySelector('.header');
+        
+        // Fonction pour obtenir l'offset dynamique du header
+        function getHeaderOffset() {
+            const headerHeight = header ? header.offsetHeight : 80;
+            return headerHeight + 20; // 20px supplémentaires
+        }
+        
+        // Smooth scroll vers une ancre
+        anchorLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                
+                if (targetSection) {
+                    const targetPosition = targetSection.offsetTop - getHeaderOffset();
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Détection de la section active lors du scroll
+        function updateActiveSection() {
+            const scrollPosition = window.scrollY + getHeaderOffset() + 100;
+            let currentSection = null;
+            
+            // Trouver la section actuellement visible
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+                
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    currentSection = sectionId;
+                }
+            });
+            
+            // Si on est en haut de la page, activer la première section
+            if (window.scrollY < 200) {
+                currentSection = 'apropos-hero';
+            }
+            
+            // Mettre à jour la classe active sur les liens
+            if (currentSection) {
+                anchorLinks.forEach(link => {
+                    const linkHref = link.getAttribute('href');
+                    if (linkHref === '#' + currentSection) {
+                        link.classList.add('active');
+                    } else {
+                        link.classList.remove('active');
+                    }
+                });
+            }
+        }
+
+        // Mettre à jour la position sticky du sous-menu quand le header change
+        function updateAnchorNavPosition() {
+            if (header) {
+                const headerHeight = header.offsetHeight;
+                anchorNav.style.top = headerHeight + 'px';
+            }
+        }
+
+        // Écouter les événements de scroll avec throttling
+        let ticking = false;
+        window.addEventListener('scroll', function() {
+            if (!ticking) {
+                window.requestAnimationFrame(function() {
+                    updateActiveSection();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+
+        // Mettre à jour la position au chargement et au redimensionnement
+        updateAnchorNavPosition();
+        window.addEventListener('resize', updateAnchorNavPosition);
+        
+        // Appel initial pour définir la section active au chargement
+        updateActiveSection();
+    })();
+    </script>
 </body>
 </html>

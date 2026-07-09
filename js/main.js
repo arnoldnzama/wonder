@@ -44,6 +44,41 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // Animated Counters (triggered when section enters viewport)
+    const counters = document.querySelectorAll('.counter');
+    if (counters.length > 0) {
+        const animateCounter = (el) => {
+            const target = parseInt(el.getAttribute('data-target'), 10);
+            const suffix = el.getAttribute('data-suffix') || '';
+            const duration = 2000; // ms
+            const frameRate = 60;
+            const totalFrames = Math.round(duration / (1000 / frameRate));
+            let frame = 0;
+            const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+            const timer = setInterval(() => {
+                frame++;
+                const progress = easeOut(frame / totalFrames);
+                const current = Math.round(progress * target);
+                el.textContent = current + suffix;
+                if (frame === totalFrames) {
+                    clearInterval(timer);
+                    el.textContent = target + suffix;
+                }
+            }, 1000 / frameRate);
+        };
+
+        const counterObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counters.forEach(counter => counterObserver.observe(counter));
+    }
+
     // Mobile menu toggle
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileNav = document.getElementById('mobileNav');

@@ -141,7 +141,7 @@
                 <a href="blog.html">Blog</a>
                 <a href="contact.html">Contact</a>
             </nav>
-            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" onclick="this.classList.toggle('active'); document.getElementById('mobileNav').classList.toggle('active');">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
                 <span></span><span></span><span></span>
             </button>
             <a href="contact.html" class="btn btn-primary">Prendre rendez-vous</a>
@@ -172,252 +172,152 @@
             </div>
         </div>
     </section>
-
-    <!-- Notre Cabinet -->
-    <section id="cabinet" class="bg-gray-light">
+    <!-- 1. Stats dynamiques -->
+    <section class="stats-section" style="padding: 6rem 0; background: white;">
         <div class="container">
-            <div class="about-grid">
-                <div class="about-text slide-in-left">
-                    <span class="section-subtitle">Excellence Internationale</span>
-                    <h2 class="section-title">Notre Cabinet</h2>
-                    <p>Wonder Consulting RH est un cabinet spécialisé en Ressources Humaines, Gestion des Talents et Transformation Organisationnelle. Nous accompagnons les entreprises dans la conception de stratégies RH sur mesure, le développement de leurs talents et la conduite de leurs transformations — avec une conviction profonde : le capital humain est le premier levier de croissance et de valeur durable.</p>
-                    <a href="apropos.html" class="btn btn-primary mt-lg">En savoir plus sur nous</a>
+            <div class="section-header reveal text-center" style="margin-bottom: 4rem;">
+                <h2 class="section-title">Nous aidons les entreprises et leurs talents à prospérer</h2>
+                <p class="section-desc" style="max-width: 700px; margin: 0 auto;">Grâce à notre expertise pointue et notre approche sur mesure, nous transformons votre potentiel en performance durable.</p>
+            </div>
+            <div class="reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0;">
+                <!-- Stat 1 -->
+                <div class="stat-counter-card" style="text-align: center; padding: 4rem 2rem; border-right: 1px solid #e5e7eb; position: relative;">
+                    <div style="font-size: 1rem; text-transform: uppercase; letter-spacing: 3px; color: #8A4997; font-weight: 700; margin-bottom: 1.5rem;">Organisations</div>
+                    <div style="font-size: 5.5rem; font-weight: 800; color: #8A4997; line-height: 1;" class="counter" data-target="150" data-suffix="+">0</div>
+                    <div style="font-size: 1.1rem; color: #6B7280; margin-top: 1rem; font-weight: 500;">Accompagnées</div>
                 </div>
-                <div class="slide-in-right" style="border-radius: var(--border-radius-xl); overflow: hidden; box-shadow: var(--shadow-lg);">
-                    <img src="hero/index.png" alt="Notre Cabinet Wonder Consulting RH" style="width:100%;height:100%;object-fit:cover;min-height:350px;display:block;">
+                <!-- Stat 2 -->
+                <div class="stat-counter-card" style="text-align: center; padding: 4rem 2rem; border-right: 1px solid #e5e7eb; position: relative;">
+                    <div style="font-size: 1rem; text-transform: uppercase; letter-spacing: 3px; color: #8A4997; font-weight: 700; margin-bottom: 1.5rem;">Secteurs</div>
+                    <div style="font-size: 5.5rem; font-weight: 800; color: #8A4997; line-height: 1;" class="counter" data-target="12" data-suffix="">0</div>
+                    <div style="font-size: 1.1rem; color: #6B7280; margin-top: 1rem; font-weight: 500;">D'expertise</div>
+                </div>
+                <!-- Stat 3 -->
+                <div class="stat-counter-card" style="text-align: center; padding: 4rem 2rem; position: relative;">
+                    <div style="font-size: 1rem; text-transform: uppercase; letter-spacing: 3px; color: #8A4997; font-weight: 700; margin-bottom: 1.5rem;">Clients</div>
+                    <div style="font-size: 5.5rem; font-weight: 800; color: #8A4997; line-height: 1;" class="counter" data-target="98" data-suffix="%">0</div>
+                    <div style="font-size: 1.1rem; color: #6B7280; margin-top: 1rem; font-weight: 500;">Satisfaits</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Nos Valeurs Premium -->
-    <section>
+
+
+    <!-- 2. Notre Cabinet -->
+    <section id="cabinet" class="cabinet-bg-section">
+        <div class="cabinet-bg-overlay"></div>
+        <div class="container reveal cabinet-hero-single">
+            <div class="cabinet-content">
+                <span class="section-subtitle" style="color: var(--accent-gold);">Excellence Internationale</span>
+                <h2 class="section-title">Votre organisation a un potentiel infini</h2>
+                <p>Wonder Consulting RH est un cabinet spécialisé en Ressources Humaines, Gestion des Talents et Transformation Organisationnelle. Nous accompagnons les entreprises dans la conception de stratégies RH sur mesure, le développement de leurs talents et la conduite de leurs transformations — avec une conviction profonde : le capital humain est le premier levier de croissance et de valeur durable.</p>
+                <p>Nous recherchons l'excellence dans chacune de nos interventions, avec intégrité, confidentialité, et une forte orientation vers les résultats mesurables.</p>
+                <a href="apropos.html" class="btn btn-primary mt-md">En savoir plus sur nous</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Échangeons sur vos projets -->
+    <section class="cta-section" style="background: linear-gradient(135deg, var(--primary-dark), var(--primary-color));">
+        <div class="container-narrow reveal text-center">
+            <h2 class="section-title" style="color: white !important;">Échangeons sur vos projets</h2>
+            <p style="color: rgba(255,255,255,0.9); font-size: 1.2rem; margin-bottom: 2rem;">Vous souhaitez structurer votre fonction RH, recruter les meilleurs talents, développer vos équipes ou conduire une transformation organisationnelle ?</p>
+            <p style="color: white; font-size: 1.25rem; font-weight: 600; margin-bottom: 2.5rem;">Faisons équipe pour construire des solutions adaptées à vos ambitions.</p>
+            
+            <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-accent" style="font-size: 1.1rem; padding: 1rem 2.5rem;">Prendre rendez-vous maintenant</a>
+                <a href="tel:+33659613056" class="btn btn-outline-light" style="font-size: 1.1rem; padding: 1rem 2.5rem;">Nous appeler</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Ils Nous Font Confiance -->
+    <section class="partners-section bg-gray-light">
         <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Fondements de notre Excellence</span>
-                <h2 class="section-title">Nos Valeurs</h2>
-                <p class="section-desc">Ces principes guident chacune de nos interventions et définissent notre engagement envers l'excellence.</p>
+            <div class="section-header reveal text-center">
+                <h2 class="section-title">Ils nous font confiance</h2>
             </div>
             
-            <div class="values-grid reveal delay-100">
-                <div class="value-card">
-                    <i class="ph ph-medal value-icon"></i>
-                    <h4>Excellence</h4>
-                    <p>Nous recherchons l'excellence dans chacune de nos interventions en proposant des solutions rigoureuses, pragmatiques et à forte valeur ajoutée.</p>
-                </div>
-                <div class="value-card">
-                    <i class="ph ph-handshake value-icon"></i>
-                    <h4>Intégrité</h4>
-                    <p>La confiance est au cœur de notre relation avec nos clients. Nous agissons avec éthique, transparence et professionnalisme.</p>
-                </div>
-                <div class="value-card">
-                    <i class="ph ph-lock-key value-icon"></i>
-                    <h4>Confidentialité</h4>
-                    <p>Nous garantissons la protection des informations qui nous sont confiées et le respect des plus hauts standards de confidentialité.</p>
-                </div>
-                <div class="value-card">
-                    <i class="ph ph-lightbulb value-icon"></i>
-                    <h4>Innovation</h4>
-                    <p>Nous intégrons les meilleures pratiques RH ainsi que les innovations technologiques afin de proposer des solutions modernes et performantes.</p>
-                </div>
-                <div class="value-card">
-                    <i class="ph ph-chart-bar value-icon"></i>
-                    <h4>Orientation résultats</h4>
-                    <p>Nos recommandations sont conçues pour produire des impacts mesurables et contribuer durablement à la performance des organisations.</p>
-                </div>
-                <div class="value-card">
-                    <i class="ph ph-users value-icon"></i>
-                    <h4>Proximité</h4>
-                    <p>Nous privilégions une relation de partenariat fondée sur l'écoute, la disponibilité et une parfaite compréhension des enjeux de nos clients.</p>
-                </div>
+            <div class="partners-marquee reveal delay-100">
+                <img src="part/15.png" alt="Partenaire" class="partner-logo">
+                <img src="part/16.png" alt="Partenaire" class="partner-logo">
+                <img src="part/19.png" alt="Partenaire" class="partner-logo">
+                <img src="part/2.png" alt="Partenaire" class="partner-logo">
+                <img src="part/3.png" alt="Partenaire" class="partner-logo">
+                <img src="part/Advans_Congo_Logo.png" alt="Partenaire" class="partner-logo">
+                <img src="part/cropped-logo2-2.png" alt="Partenaire" class="partner-logo">
+                <img src="part/fameco-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/GRB-300x300-PNG-150x150.png" alt="Partenaire" class="partner-logo">
+                <img src="part/GTS-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/images.png" alt="Partenaire" class="partner-logo">
+                <img src="part/img_baobab_page-0001-1-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/img_socium_page-0001-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/img_vlisco_page-0001-1-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/LOGO-rawbank.png" alt="Partenaire" class="partner-logo">
+                <img src="part/logo.svg" alt="Partenaire" class="partner-logo">
+                <img src="part/Logo_Colruyt_Group.png" alt="Partenaire" class="partner-logo">
+                <img src="part/maxresdefault.png" alt="Partenaire" class="partner-logo">
+                <img src="part/Mota-Engil.svg.png" alt="Partenaire" class="partner-logo">
+                <img src="part/orange-150x150.png" alt="Partenaire" class="partner-logo">
+                <img src="part/Perenco_Logo.svg.png" alt="Partenaire" class="partner-logo">
+                <img src="part/Yoka-Logo-150x150.png" alt="Partenaire" class="partner-logo">
+
             </div>
         </div>
     </section>
 
-    <!-- Pourquoi choisir notre cabinet ? -->
-    <section class="bg-gray-light">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Notre Différence</span>
-                <h2 class="section-title">Pourquoi choisir notre cabinet ?</h2>
-                <p class="section-desc">Notre ambition dépasse la simple prestation de conseil.</p>
-            </div>
-            
-            <div class="about-grid reveal delay-100">
-                <div class="about-text">
-                    <p>Nous nous engageons à devenir un partenaire de confiance capable d'accompagner durablement la croissance et la transformation de votre organisation.</p>
-                    <p>Notre expertise combine une vision stratégique des Ressources Humaines, une parfaite compréhension des enjeux opérationnels et une approche pragmatique orientée vers les résultats.</p>
-                    <p>Chaque mission est pensée pour apporter des solutions concrètes, adaptées à votre contexte et alignées avec vos objectifs de développement.</p>
-                </div>
-                
-                <div class="card">
-                    <h3 class="mb-md">Les bénéfices pour votre organisation</h3>
-                    <p>En collaborant avec notre cabinet, vous bénéficiez notamment de :</p>
-                    <ul class="benefits-list">
-                        <li><i class="ph ph-check-circle"></i> Une fonction RH plus performante et mieux structurée</li>
-                        <li><i class="ph ph-check-circle"></i> Des processus RH optimisés et sécurisés</li>
-                        <li><i class="ph ph-check-circle"></i> Une meilleure attraction et fidélisation des talents</li>
-                        <li><i class="ph ph-check-circle"></i> Une montée en compétences de vos équipes</li>
-                        <li><i class="ph ph-check-circle"></i> Une amélioration durable de la performance organisationnelle</li>
-                        <li><i class="ph ph-check-circle"></i> Une transformation RH maîtrisée</li>
-                        <li><i class="ph ph-check-circle"></i> Une meilleure conformité aux exigences réglementaires</li>
-                        <li><i class="ph ph-check-circle"></i> Une prise de décision RH fondée sur des données et des indicateurs pertinents</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pourquoi nous faire confiance ? -->
-    <section>
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Notre Engagement</span>
-                <h2 class="section-title">Pourquoi nous faire confiance ?</h2>
-                <p class="section-desc">Parce que les Ressources Humaines sont aujourd'hui un levier stratégique de compétitivité.</p>
-            </div>
-            
-            <div class="about-grid reveal delay-100">
-                <div class="card">
-                    <h3 class="mb-md">Notre Approche</h3>
-                    <p>Nous combinons expertise, vision stratégique et compréhension des réalités opérationnelles pour proposer des solutions sur mesure, adaptées aux défis de votre organisation.</p>
-                    <p>Notre engagement est de vous accompagner avec rigueur, proximité et exigence afin de transformer votre capital humain en un véritable facteur de croissance durable.</p>
-                </div>
-                
-                <div class="card">
-                    <h3 class="mb-md">Notre Engagement</h3>
-                    <p>Nous mettons notre expertise au service des organisations qui souhaitent faire de leur capital humain un véritable facteur de performance et de compétitivité.</p>
-                    <p>Notre engagement est simple : vous accompagner avec professionnalisme, proximité et exigence afin de construire des solutions RH durables, créatrices de valeur et adaptées à vos ambitions.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Nos Expertises (Aperçu) -->
-    <section id="expertises" class="bg-gray-light">
+    <!-- Notre Engagement -->
+    <section class="bg-gradient-purple" style="color: white;">
         <div class="container">
             <div class="section-header reveal">
-                <span class="section-subtitle">Domaines d'Excellence</span>
-                <h2 class="section-title">Nos Expertises</h2>
-                <p class="section-desc">Notre expertise couvre l'ensemble des enjeux liés aux Ressources Humaines.</p>
+                <span class="section-subtitle" style="color: var(--accent-gold); background: rgba(255, 255, 255, 0.1);">Notre Promesse</span>
+                <h2 class="section-title">Notre Engagement</h2>
+                <p class="section-desc" style="color: rgba(255, 255, 255, 0.9);">
+                    Nous mettons notre expertise au service des organisations qui souhaitent faire de leur capital humain un véritable facteur de performance et de compétitivité.
+                </p>
             </div>
             
-            <div class="expertises-grid">
-                <div class="expertise-card reveal delay-100">
-                    <div class="expertise-icon"><i class="ph ph-clipboard-text"></i></div>
-                    <h3>Audit RH & Diagnostic Organisationnel</h3>
-                </div>
-                
-                <div class="expertise-card reveal delay-200">
-                    <div class="expertise-icon"><i class="ph ph-users-three"></i></div>
-                    <h3>Recrutement & Acquisition de Talents</h3>
-                </div>
-                
-                <div class="expertise-card reveal delay-300">
-                    <div class="expertise-icon"><i class="ph ph-chart-line-up"></i></div>
-                    <h3>Gestion de la Performance</h3>
-                </div>
-                
-                <div class="expertise-card reveal delay-100">
-                    <div class="expertise-icon"><i class="ph ph-star"></i></div>
-                    <h3>Gestion des Talents</h3>
-                </div>
-                
-                <div class="expertise-card reveal delay-200">
-                    <div class="expertise-icon"><i class="ph ph-graduation-cap"></i></div>
-                    <h3>Formation & Développement</h3>
-                </div>
-                
-                <div class="expertise-card reveal delay-300">
-                    <div class="expertise-icon"><i class="ph ph-laptop"></i></div>
-                    <h3>Transformation Digitale RH</h3>
-                </div>
-                
-                <div class="expertise-card reveal delay-100">
-                    <div class="expertise-icon"><i class="ph ph-strategy"></i></div>
-                    <h3>Conseil Stratégique RH</h3>
-                </div>
-                
-                <div class="expertise-card reveal delay-200">
-                    <div class="expertise-icon"><i class="ph ph-shield-warning"></i></div>
-                    <h3>Gestion des Risques RH</h3>
-                </div>
-            </div>
-            
-            <div class="text-center mt-xl">
-                <a href="expertises.html" class="btn btn-primary">Découvrir toutes nos expertises</a>
+            <div class="card reveal delay-100" style="background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); text-align: center;">
+                <h3 style="color: white;">Notre engagement est simple</h3>
+                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.25rem; line-height: 1.6;">
+                    Vous accompagner avec professionnalisme, proximité et exigence afin de construire des solutions RH durables, créatrices de valeur et adaptées à vos ambitions.
+                </p>
+                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.125rem; font-style: italic; margin-top: 2rem;">
+                    « Ensemble, donnons une nouvelle dimension à votre capital humain »
+                </p>
             </div>
         </div>
     </section>
 
-    <!-- Qui accompagnons-nous ? -->
-    <section>
+
+
+    <!-- 5. Vous parlez de nous ! -->
+    <section style="margin-bottom: 4rem; margin-top: 4rem;">
         <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Notre Écosystème Client</span>
-                <h2 class="section-title">Qui accompagnons-nous ?</h2>
-                <p class="section-desc">Nous accompagnons les organisations de toutes tailles et de tous secteurs d'activité dans leurs projets RH et leurs transformations.</p>
+            <div class="section-header reveal text-center">
+                <h2 class="section-title">Vous parlez de nous !</h2>
             </div>
             
-            <div class="about-grid reveal delay-100">
-                <div class="about-text">
-                    <p>Quelle que soit la maturité de votre fonction RH, nous adaptons notre accompagnement à vos enjeux, à votre environnement et à vos ambitions.</p>
-                    <p>Nos clients comprennent notamment :</p>
+            <div class="testimonials-grid reveal delay-100">
+                <div class="testimonial-item text-center">
+                    <i class="ph-fill ph-quotes testimonial-quote-icon" style="display: block; text-align: center;"></i>
+                    <p class="testimonial-text">"L'accompagnement de Wonder Consulting RH a été déterminant dans notre transformation organisationnelle. Une équipe réactive, experte et véritablement à l'écoute de nos enjeux."</p>
+                    <div class="testimonial-author">Directeur Général</div>
+                    <div class="testimonial-role">Secteur Bancaire</div>
                 </div>
-                
-                <div class="card">
-                    <h3 class="mb-md">Types d'Organisations</h3>
-                    <ul class="benefits-list">
-                        <li><i class="ph-fill ph-buildings"></i> Grandes entreprises.</li>
-                        <li><i class="ph-fill ph-storefront"></i> PME et ETI.</li>
-                        <li><i class="ph-fill ph-rocket"></i> Start-up et entreprises en forte croissance.</li>
-                        <li><i class="ph-fill ph-bank"></i> Institutions publiques.</li>
-                        <li><i class="ph-fill ph-globe"></i> Organisations internationals.</li>
-                        <li><i class="ph-fill ph-hands-clapping"></i> ONG et associations.</li>
-                        <li><i class="ph-fill ph-git-branch"></i> Filiales de groupes internationaux.</li>
-                    </ul>
+                <div class="testimonial-item text-center">
+                    <i class="ph-fill ph-quotes testimonial-quote-icon" style="display: block; text-align: center;"></i>
+                    <p class="testimonial-text">"Grâce à leur expertise en recrutement, nous avons pu structurer notre pôle direction avec des talents exceptionnels qui partagent pleinement notre culture d'entreprise."</p>
+                    <div class="testimonial-author">DRH Groupe</div>
+                    <div class="testimonial-role">Industrie</div>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Notre Méthodologie (Aperçu) -->
-    <section class="bg-gray-light">
-        <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Notre Approche</span>
-                <h2 class="section-title">Notre Méthodologie</h2>
-                <p class="section-desc">Notre approche repose sur une démarche structurée et collaborative, conçue pour répondre aux besoins spécifiques de chaque organisation.</p>
-            </div>
-            
-            <div class="about-grid reveal delay-100">
-                <div class="card">
-                    <h3 class="mb-md">Processus d'Accompagnement</h3>
-                    <p>Nous analysons vos enjeux, identifions les leviers d'amélioration, élaborons des solutions adaptées et vous accompagnons dans leur mise en œuvre afin de garantir des résultats durables et mesurables.</p>
+                <div class="testimonial-item text-center">
+                    <i class="ph-fill ph-quotes testimonial-quote-icon" style="display: block; text-align: center;"></i>
+                    <p class="testimonial-text">"Un audit RH rigoureux et des recommandations pragmatiques. Nous avons gagné en efficacité et en sérénité dans la gestion quotidienne de nos ressources humaines."</p>
+                    <div class="testimonial-author">Fondateur</div>
+                    <div class="testimonial-role">Tech & Innovation</div>
                 </div>
-                
-                <div class="card">
-                    <h3 class="mb-md">Approche Structurée</h3>
-                    <p>Notre méthodologie combine expertise technique, vision stratégique et compréhension approfondie des réalités opérationnelles.</p>
-                    <div class="text-center mt-md">
-                        <a href="methodologie.html" class="btn btn-outline">Découvrir notre méthodologie complète</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Premium -->
-    <section class="cta-section">
-        <div class="container-narrow reveal">
-            <h2>Échangeons sur vos projets</h2>
-            <p>Vous souhaitez structurer votre fonction RH, recruter les meilleurs talents, développer vos équipes ou conduire une transformation organisationnelle ?</p>
-            <p><strong>Faisons équipe pour construire des solutions adaptées à vos ambitions.</strong></p>
-            <p>Ensemble, faisons de vos Ressources Humaines un moteur de croissance, de performance et de création de valeur.</p>
-            
-            <div class="mt-xl">
-                <a href="contact.html" class="btn btn-accent">Prendre rendez-vous maintenant</a>
-                <a href="tel:+33659613056" class="btn btn-outline ml-sm">Nous appeler</a>
             </div>
         </div>
     </section>

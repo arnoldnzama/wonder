@@ -89,7 +89,7 @@
                 <a href="blog.html">Blog</a>
                 <a href="contact.html">Contact</a>
             </nav>
-            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" onclick="this.classList.toggle('active'); document.getElementById('mobileNav').classList.toggle('active');">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
                 <span></span><span></span><span></span>
             </button>
             <a href="contact.html" class="btn btn-primary">Prendre rendez-vous</a>
@@ -115,36 +115,32 @@
         </div>
     </section>
 
-    <!-- Introduction -->
-    <section>
+    <!-- Stats dynamiques -->
+    <section class="stats-section" style="padding: 6rem 0; background: white;">
         <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Notre Couverture Sectorielle</span>
-                <h2 class="section-title">Expertise Adaptée à Chaque Secteur</h2>
-                <p class="section-desc">Chaque secteur d'activité présente des défis RH spécifiques. Notre connaissance approfondie des différents environnements industriels nous permet de proposer des solutions adaptées et pertinentes.</p>
+            <div class="section-header reveal text-center" style="margin-bottom: 4rem;">
+                <h2 class="section-title">Nous aidons les entreprises et leurs talents à prospérer</h2>
+                <p class="section-desc" style="max-width: 700px; margin: 0 auto;">Grâce à notre expertise pointue et notre approche sur mesure, nous transformons votre potentiel en performance durable.</p>
             </div>
-            
-            <div class="statistics-grid reveal delay-100">
-                <div class="statistic-card">
-                    <div class="statistic-number">12+</div>
-                    <div class="statistic-label">Secteurs d'Expertise</div>
+            <div class="reveal sector-stats-grid">
+                <div class="stat-counter-card">
+                    <div class="stat-counter-kicker">Organisations</div>
+                    <div class="counter stat-counter-number" data-target="150" data-suffix="+">0</div>
+                    <div class="stat-counter-label">Accompagnées</div>
                 </div>
-                <div class="statistic-card">
-                    <div class="statistic-number">150+</div>
-                    <div class="statistic-label">Organisations Accompagnées</div>
+                <div class="stat-counter-card">
+                    <div class="stat-counter-kicker">Secteurs</div>
+                    <div class="counter stat-counter-number" data-target="12" data-suffix="">0</div>
+                    <div class="stat-counter-label">D'expertise</div>
                 </div>
-                <div class="statistic-card">
-                    <div class="statistic-number">20+</div>
-                    <div class="statistic-label">Années d'Expérience</div>
-                </div>
-                <div class="statistic-card">
-                    <div class="statistic-number">98%</div>
-                    <div class="statistic-label">Clients Satisfaits</div>
+                <div class="stat-counter-card">
+                    <div class="stat-counter-kicker">Clients</div>
+                    <div class="counter stat-counter-number" data-target="98" data-suffix="%">0</div>
+                    <div class="stat-counter-label">Satisfaits</div>
                 </div>
             </div>
         </div>
     </section>
-
     <!-- Secteurs d'Activité -->
     <section class="bg-gray-light">
         <div class="container">
@@ -249,7 +245,7 @@
                 <p class="section-desc">Notre expertise sectorielle nous permet d'adapter nos solutions aux spécificités de chaque environnement industriel.</p>
             </div>
             
-            <div class="values-grid reveal delay-100">
+            <div class="values-grid grid-four primary-card-grid reveal delay-100">
                 <div class="card">
                     <h4 class="mb-sm">Veille Sectorielle Continue</h4>
                     <p>Analyse permanente des tendances, réglementations et pratiques spécifiques à chaque secteur d'activité.</p>
@@ -270,66 +266,69 @@
         </div>
     </section>
 
-    <!-- Clients -->
-    <section class="bg-gray-light">
+    <!-- Ils Nous Font Confiance -->
+    <section class="partners-section bg-gray-light">
         <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Nos Références</span>
-                <h2 class="section-title">Ils Nous Font Confiance</h2>
-                <p class="section-desc">Des organisations de tous les secteurs nous font confiance pour leurs projets de transformation RH.</p>
+            <div class="section-header reveal text-center">
+                <h2 class="section-title">Ils nous font confiance</h2>
             </div>
             
-            <div class="client-logos reveal delay-100">
-                <div class="client-logo">Banque</div>
-                <div class="client-logo">Industrie</div>
-                <div class="client-logo">Santé</div>
-                <div class="client-logo">Tech</div>
-                <div class="client-logo">Énergie</div>
-                <div class="client-logo">Retail</div>
-                <div class="client-logo">Services</div>
-                <div class="client-logo">Public</div>
+            <div class="partners-marquee reveal delay-100">
+                <img src="part/15.png" alt="Partenaire" class="partner-logo">
+                <img src="part/16.png" alt="Partenaire" class="partner-logo">
+                <img src="part/19.png" alt="Partenaire" class="partner-logo">
+                <img src="part/2.png" alt="Partenaire" class="partner-logo">
+                <img src="part/3.png" alt="Partenaire" class="partner-logo">
+                <img src="part/Advans_Congo_Logo.png" alt="Partenaire" class="partner-logo">
+                <img src="part/cropped-logo2-2.png" alt="Partenaire" class="partner-logo">
+                <img src="part/fameco-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/GRB-300x300-PNG-150x150.png" alt="Partenaire" class="partner-logo">
+                <img src="part/GTS-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/images.png" alt="Partenaire" class="partner-logo">
+                <img src="part/img_baobab_page-0001-1-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/img_socium_page-0001-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/img_vlisco_page-0001-1-150x150.jpg" alt="Partenaire" class="partner-logo">
+                <img src="part/LOGO-rawbank.png" alt="Partenaire" class="partner-logo">
+                <img src="part/logo.svg" alt="Partenaire" class="partner-logo">
+                <img src="part/Logo_Colruyt_Group.png" alt="Partenaire" class="partner-logo">
+                <img src="part/maxresdefault.png" alt="Partenaire" class="partner-logo">
+                <img src="part/Mota-Engil.svg.png" alt="Partenaire" class="partner-logo">
+                <img src="part/orange-150x150.png" alt="Partenaire" class="partner-logo">
+                <img src="part/Perenco_Logo.svg.png" alt="Partenaire" class="partner-logo">
+                <img src="part/Yoka-Logo-150x150.png" alt="Partenaire" class="partner-logo">
             </div>
         </div>
     </section>
 
-    <!-- Témoignages Sectoriels -->
-    <section>
+    <!-- Vous parlez de nous ! -->
+    <section style="margin-bottom: 4rem; margin-top: 4rem;">
         <div class="container">
-            <div class="section-header reveal">
-                <span class="section-subtitle">Retours d'Expérience</span>
-                <h2 class="section-title">Témoignages par Secteur</h2>
+            <div class="section-header reveal text-center">
+                <h2 class="section-title">Vous parlez de nous !</h2>
             </div>
             
-            <div class="values-grid reveal delay-100">
-                <div class="testimonial-card">
-                    <div class="testimonial-content">
-                        <p>"Wonder Consulting a parfaitement compris les enjeux réglementaires spécifiques à notre secteur bancaire et nous a accompagnés dans une transformation majeure."</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar"></div>
-                            <div class="author-info">
-                                <h5>Pierre Lefèvre</h5>
-                                <p>Directeur des Ressources Humaines, Groupe Bancaire</p>
-                            </div>
-                        </div>
-                    </div>
+            <div class="testimonials-grid reveal delay-100">
+                <div class="testimonial-item text-center">
+                    <i class="ph-fill ph-quotes testimonial-quote-icon" style="display: block; text-align: center;"></i>
+                    <p class="testimonial-text">"L'accompagnement de Wonder Consulting RH a été déterminant dans notre transformation organisationnelle. Une équipe réactive, experte et véritablement à l'écoute de nos enjeux."</p>
+                    <div class="testimonial-author">Directeur Général</div>
+                    <div class="testimonial-role">Secteur Bancaire</div>
                 </div>
-                
-                <div class="testimonial-card">
-                    <div class="testimonial-content">
-                        <p>"Leur expertise sectorielle dans la santé nous a permis de mettre en place des solutions adaptées à nos spécificités médicales et paramédicales."</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar"></div>
-                            <div class="author-info">
-                                <h5>Dr. Sophie Martin</h5>
-                                <p>Directrice Générale, Centre Hospitalier</p>
-                            </div>
-                        </div>
-                    </div>
+                <div class="testimonial-item text-center">
+                    <i class="ph-fill ph-quotes testimonial-quote-icon" style="display: block; text-align: center;"></i>
+                    <p class="testimonial-text">"Grâce à leur expertise en recrutement, nous avons pu structurer notre pôle direction avec des talents exceptionnels qui partagent pleinement notre culture d'entreprise."</p>
+                    <div class="testimonial-author">DRH Groupe</div>
+                    <div class="testimonial-role">Industrie</div>
+                </div>
+                <div class="testimonial-item text-center">
+                    <i class="ph-fill ph-quotes testimonial-quote-icon" style="display: block; text-align: center;"></i>
+                    <p class="testimonial-text">"Un audit RH rigoureux et des recommandations pragmatiques. Nous avons gagné en efficacité et en sérénité dans la gestion quotidienne de nos ressources humaines."</p>
+                    <div class="testimonial-author">Fondateur</div>
+                    <div class="testimonial-role">Tech & Innovation</div>
                 </div>
             </div>
         </div>
     </section>
-
     <!-- CTA -->
     <section class="cta-section">
         <div class="container-narrow reveal">
