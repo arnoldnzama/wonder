@@ -45,27 +45,7 @@ new_middle = f"""    <!-- 1. Stats -->
                 <h2 class="section-title">Nous aidons les entreprises et leurs talents à prospérer</h2>
                 <p class="section-desc" style="max-width: 800px; margin: 0 auto;">Grâce à notre expertise pointue et notre approche sur mesure, nous transformons votre potentiel en performance durable.</p>
             </div>
-            <div class="stats-grid reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
-                <!-- Stat 1 -->
-                <div style="text-align: center;">
-                    <img src="hero/secteurs.png" alt="Organisations Accompagnées" style="width: 100%; height: 250px; object-fit: cover; border-radius: var(--border-radius-lg); margin-bottom: 1.5rem; box-shadow: var(--shadow-md);">
-                    <div style="font-size: 3.5rem; font-weight: 700; color: var(--primary-color); line-height: 1;">150+</div>
-                    <div style="font-size: 1.25rem; font-weight: 600; color: var(--gray-dark); margin-top: 0.5rem;">Organisations Accompagnées</div>
-                </div>
-                <!-- Stat 2 -->
-                <div style="text-align: center;">
-                    <img src="hero/Expertises.png" alt="Secteurs d'Expertise" style="width: 100%; height: 250px; object-fit: cover; border-radius: var(--border-radius-lg); margin-bottom: 1.5rem; box-shadow: var(--shadow-md);">
-                    <div style="font-size: 3.5rem; font-weight: 700; color: var(--primary-color); line-height: 1;">12</div>
-                    <div style="font-size: 1.25rem; font-weight: 600; color: var(--gray-dark); margin-top: 0.5rem;">Secteurs d'Expertise</div>
-                </div>
-                <!-- Stat 3 -->
-                <div style="text-align: center;">
-                    <img src="hero/contact.png" alt="Clients Satisfaits" style="width: 100%; height: 250px; object-fit: cover; border-radius: var(--border-radius-lg); margin-bottom: 1.5rem; box-shadow: var(--shadow-md);">
-                    <div style="font-size: 3.5rem; font-weight: 700; color: var(--primary-color); line-height: 1;">98%</div>
-                    <div style="font-size: 1.25rem; font-weight: 600; color: var(--gray-dark); margin-top: 0.5rem;">Clients Satisfaits</div>
-                </div>
-            </div>
-        </div>
+           
     </section>
 
     <!-- 2. Notre Cabinet -->
